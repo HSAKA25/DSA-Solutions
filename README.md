@@ -2,7 +2,7 @@
 
 A comprehensive collection of **42 Data Structures & Algorithms** problems solved in Java, organized by category.
 
-## 📂 Structure
+##  Structure
 
 ```
 DSA_Solutions/
