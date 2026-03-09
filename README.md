@@ -12,7 +12,7 @@ DSA_Solutions/
 └── 04_Linked_List/       (Q39 - Q42)
 ```
 
-## 📝 Problem List
+##  Problem List
 
 ### Number System (Q1–Q7)
 | # | Problem | Approach | Time |
@@ -72,7 +72,7 @@ DSA_Solutions/
 | 41 | Find Middle Node | Slow & Fast pointer | O(n) |
 | 42 | Merge Two Sorted Lists | Dummy node + comparison | O(m+n) |
 
-## 🚀 How to Run
+##  How to Run
 
 ```bash
 cd DSA_Solutions/01_Number_System
